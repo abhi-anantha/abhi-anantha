@@ -33,7 +33,7 @@ Dynatrace AppEngine apps for the questions customers ask most often.
 
 | Project | The question behind the code | Status |
 | :--- | :--- | :--- |
-| **Query Optimiser** | *Which dashboards, notebooks, apps and API callers drive Grail query, ingest and retention cost, and which should we fix first?* Priced from billing events, with rate-card support, budgets, trend forecasts and chargeback. | 🔒 Publishing soon |
+| **[Query Optimiser](https://github.com/abhi-anantha/query-optimiser-app)** | *Which dashboards, notebooks, apps and API callers drive Grail query, ingest and retention cost, and which should we fix first?* Priced from billing events with rate-card support: a cost-vs-effort map of assets, trend analysis with comparison periods and spike detection, and every billed query with its DQL, findings and estimated savings. | ✅ Public |
 | **Infrastructure Optimiser** | *Which hosts and Kubernetes workloads drive infrastructure monitoring consumption, who owns them, and what should change?* Inventory, attribution, governance, daily consumption trends, rate-card pricing and prioritised recommendations. | 🔒 Publishing soon |
 | **Health & Value Mindmap** | *Can platform health and customer value fit on one executive-friendly page?* Themes → pillars → KPIs, with maturity scoring, coverage analysis and AI-assisted KPI evaluation. | 🔒 Publishing soon |
 
